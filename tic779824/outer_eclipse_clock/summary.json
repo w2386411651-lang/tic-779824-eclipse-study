@@ -1,0 +1,35 @@
+{
+  "A_epoch": 2236.4110686058684,
+  "A_period": 15.969935479449196,
+  "fit": {
+    "K": -15.874061832190906,
+    "sigma_known": 15.747176335986005,
+    "known95_low": -46.737960552375384,
+    "known95_high": 14.98983688799357,
+    "dof": 1,
+    "chi2": 10.902606823827407,
+    "linear_chi2": 11.918787082941385,
+    "delta_chi2": 1.0161802591139786,
+    "interval_low": -676.5427357249819,
+    "interval_high": 644.7946120606,
+    "F_p": 0.8113645873088189,
+    "epoch_btjd": 2234.9076723599137,
+    "period_days": 29.971183297446682,
+    "coordinate_raw_span": 1.5369939494493696,
+    "coordinate_residual_span": 1.6327834836278738,
+    "residualized_weighted_rms": 0.18302317175416738,
+    "coordinate_power_retained": 0.9207186214916226
+  },
+  "free_phase": {
+    "rank": 4,
+    "dof": 0,
+    "sine": -19.945049572630673,
+    "cosine": -51.859080911046206,
+    "amplitude": 55.56230084682538
+  },
+  "input_hashes": {
+    "calibrated_depths\\target_times.csv": "c059c272d8fa6dbc4d504c012f77389698a2fb0530d1b3058a2c5426b1ff2d9a",
+    "calibrated_depths\\target_ephemerides.csv": "317e9d0da503b568ba3d496ccaa46438f3bd9181dc132c60d9df28264116d1a3",
+    "timing_tests.csv": "520c0b3c0ebdc0dae54c82c8810a75b7fb93cc6e03714ae5e09e491285ff0532"
+  }
+}

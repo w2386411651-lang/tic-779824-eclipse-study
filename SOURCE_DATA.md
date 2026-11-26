@@ -1,0 +1,8 @@
+# Data provenance
+
+- TESS full-frame image cutouts for TIC 779824 are centered at RA 134.806544°, Dec −3.993417° (ICRS), with a 9×9 pixel footprint. The five download URLs and checksums of the archives used are in [tess_inputs.json](tic779824/tess_inputs.json). The same-detector comparison uses sectors 34, 61 and 88 (camera 1, CCD 2). Images are publicly served by [STScI MAST TESSCut](https://mast.stsci.edu/tesscut/).
+- The measured stellar fluxes used TESS SPOC response grids and Gaia DR3 positions. [Response files and checksums](tic779824/calibrated_depths/prf_sources.json) · [Gaia DR3 archive](https://gea.esac.esa.int/archive/) · [TESS calibration products](https://archive.stsci.edu/missions-and-data/tess/data-products)
+- [TESS orbit queries and checksums](tic779824/calibrated_depths/clock_sources.json) identify the NASA/JPL Horizons inputs used to correct the time from the nominal CCD direction to the target.
+- The ground analysis uses ZTF/IPAC and ASAS-SN Sky Patrol. The independent single-image test uses same-field comparison stars. [ZTF archive](https://irsa.ipac.caltech.edu/Missions/ztf.html) · [ASAS-SN Sky Patrol](https://asas-sn.github.io/skypatrol/lightcurves.html)
+- Published discovery, target identifiers and original ambiguous ephemerides: [Kostov et al., MNRAS 527, 3995](https://doi.org/10.1093/mnras/stad2947) · [Machine-readable discovery catalog](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/527/3995).
+- The two principal fits reproduce from the released derived data. The original missions and surveys maintain the raw data and their attribution and use terms. No account information or unpublished observing files are required.

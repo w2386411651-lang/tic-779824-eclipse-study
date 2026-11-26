@@ -1,0 +1,27 @@
+[
+  {
+    "file": "s8.zip",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.806544&dec=-3.993417&x=9&y=9&units=px&sector=8",
+    "sha256": "91d872ff6a36746b338a5cdc8e83a54e365a56f41878f758407dfd8dc5b08cb9"
+  },
+  {
+    "file": "s34.zip",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.806544&dec=-3.993417&x=9&y=9&units=px&sector=34",
+    "sha256": "e135681daa5dd87348da561445d2a01cc1c38b67a3466cbf2a8c2d9a3b897378"
+  },
+  {
+    "file": "s61.zip",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.806544&dec=-3.993417&x=9&y=9&units=px&sector=61",
+    "sha256": "dc3c6648077a9658f194987902fe840b49d3019473563960487d00a10ddb7e1c"
+  },
+  {
+    "file": "s88.zip",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.806544&dec=-3.993417&x=9&y=9&units=px&sector=88",
+    "sha256": "dcd5988deab4a8f31ab444319d045abceda14bbab1ebed0480c9d86e8741d8e9"
+  },
+  {
+    "file": "s99.zip",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=134.806544&dec=-3.993417&x=9&y=9&units=px&sector=99",
+    "sha256": "c7467adb594c9b2ff3761e41101bf3a61379e697ee39bfc33348e25cb8ad2ccc"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "sector": 8,
+    "file": "horizons_s0008.txt",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-95%27&CENTER=%27500%400%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&VEC_TABLE=%271%27&START_TIME=%27JD2458516%27&STOP_TIME=%27JD2458543%27&STEP_SIZE=%274+h%27",
+    "sha256": "36c52633ed8cb0f846fcc4886a59e043fc72198fa13ea7f021a10ff8073b05b7"
+  },
+  {
+    "sector": 34,
+    "file": "horizons_s0034.txt",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-95%27&CENTER=%27500%400%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&VEC_TABLE=%271%27&START_TIME=%27JD2459227%27&STOP_TIME=%27JD2459256%27&STEP_SIZE=%274+h%27",
+    "sha256": "6dfa7b0c9cae04fb1ba00568ad19ef5f829dd1c7d30a0c35b18a242ea3eafae8"
+  },
+  {
+    "sector": 61,
+    "file": "horizons_s0061.txt",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-95%27&CENTER=%27500%400%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&VEC_TABLE=%271%27&START_TIME=%27JD2459961%27&STOP_TIME=%27JD2459990%27&STEP_SIZE=%274+h%27",
+    "sha256": "89df5e29f61e73ecb2871ad4fed27a0552e2a1cf3cc90958ab391d3a3b88bd52"
+  },
+  {
+    "sector": 88,
+    "file": "horizons_s0088.txt",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-95%27&CENTER=%27500%400%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&VEC_TABLE=%271%27&START_TIME=%27JD2460692%27&STOP_TIME=%27JD2460718%27&STEP_SIZE=%274+h%27",
+    "sha256": "77eb5b5db34ef9f80b608ec24f58c22ac74bba4ab2cbbb6ef590477bf0be760f"
+  },
+  {
+    "sector": 99,
+    "file": "horizons_s0099.txt",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-95%27&CENTER=%27500%400%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&OUT_UNITS=%27AU-D%27&CSV_FORMAT=%27YES%27&VEC_TABLE=%271%27&START_TIME=%27JD2461048%27&STOP_TIME=%27JD2461075%27&STEP_SIZE=%274+h%27",
+    "sha256": "b7c668e8ecab51fff192c9b7ed16e0381ee5aeea894da3a83d6fcb2cc065bd0b"
+  }
+]

@@ -1,0 +1,17 @@
+axis,bin,trigger_count,minimum_unmatched,zero_track_trigger_count,strict_three_day_zero,clean_trigger_count,clean_minimum_unmatched,groups_separated_1s,group_minimum_unmatched_1s,groups_separated_5s,group_minimum_unmatched_5s,min_fraction_of_catalog_triggers
+all,all,327,79,53,10,287,71,318,76,310,74,0.2415902140672783
+fluence_jyms,<5,206,49,37,8,184,45,204,48,198,46,0.23786407766990292
+fluence_jyms,5-<10,66,8,8,2,56,7,66,8,66,8,0.12121212121212122
+fluence_jyms,>=10,24,3,3,0,20,2,24,3,24,3,0.125
+fluence_jyms,missing,31,5,5,0,27,4,31,5,31,5,0.16129032258064516
+boxcar_ms,<10,98,10,6,1,88,8,96,10,94,9,0.10204081632653061
+boxcar_ms,10-<30,175,40,36,6,150,36,174,40,172,40,0.22857142857142856
+boxcar_ms,>=30,53,12,11,3,48,11,52,12,52,12,0.22641509433962265
+boxcar_ms,missing,1,0,0,0,1,0,1,0,1,0,0.0
+bonsai_snr,<12,179,45,37,9,155,42,178,45,174,44,0.25139664804469275
+bonsai_snr,12-<20,116,17,14,1,103,15,113,15,113,15,0.14655172413793102
+bonsai_snr,>=20,32,2,2,0,29,1,32,2,32,2,0.0625
+bonsai_snr,missing,0,0,0,0,0,0,0,0,0,0,
+fluence>=5_and_box_ms,<10,12,0,0,0,12,0,12,0,12,0,0.0
+fluence>=5_and_box_ms,10-<30,55,9,9,1,43,7,55,9,55,9,0.16363636363636364
+fluence>=5_and_box_ms,>=30,23,2,2,1,21,2,23,2,23,2,0.08695652173913043

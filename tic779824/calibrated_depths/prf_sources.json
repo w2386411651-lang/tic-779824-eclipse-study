@@ -1,0 +1,72 @@
+[
+  {
+    "name": "tess2019107181900-prf-1-1-row1536-col0557.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd1/tess2019107181900-prf-1-1-row1536-col0557.fits",
+    "sha256": "0a61e445e6014700c8dfb83d0f89eb2b7dca44cf93d4884d90ea17dea2ebb6fd"
+  },
+  {
+    "name": "tess2019107181900-prf-1-1-row1536-col1069.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd1/tess2019107181900-prf-1-1-row1536-col1069.fits",
+    "sha256": "6609e6943c479f4c0a28689df716083f45feb398acbc130c9083f7b3b73fe83d"
+  },
+  {
+    "name": "tess2019107181900-prf-1-1-row2048-col0557.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd1/tess2019107181900-prf-1-1-row2048-col0557.fits",
+    "sha256": "2f29f150075a6a6c43cc9f25f3315e57a9daf774f91bbc90dbae2f27fabd1352"
+  },
+  {
+    "name": "tess2019107181900-prf-1-1-row2048-col1069.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd1/tess2019107181900-prf-1-1-row2048-col1069.fits",
+    "sha256": "4fedab3149de572c87ea4e9b6229c6862364321338f4587fb058ec85a044a195"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row1536-col1069.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row1536-col1069.fits",
+    "sha256": "047685d87b89571cddbdca4883048a23da28639cd46a75a20bc97c7d1e25f95e"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row1536-col1580.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row1536-col1580.fits",
+    "sha256": "86829d56247f9a223bca4b863eb953e965716066f1bcbb57ccd75d78e821e3fd"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row1536-col2092.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row1536-col2092.fits",
+    "sha256": "e25838755d8af423b4e96d68e13d4f63e194c0f29de531a524040b91ad4600d4"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row2048-col1069.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row2048-col1069.fits",
+    "sha256": "8fd57cad34e360cca2b46991778f876abe7d05e0c6ec1b2a2587ba68f60b2f0b"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row2048-col1580.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row2048-col1580.fits",
+    "sha256": "e6272ac3d3736b3e586e3a76715de52154bddb49bd8f58d4312a93bfd6119e40"
+  },
+  {
+    "name": "tess2019107181901-prf-1-2-row2048-col2092.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd2/tess2019107181901-prf-1-2-row2048-col2092.fits",
+    "sha256": "a65dfa5519c86165e1f93aca3555ee1ed3eb14bde6382f55f317a1622779be8b"
+  },
+  {
+    "name": "tess2019107181901-prf-1-3-row1025-col1580.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd3/tess2019107181901-prf-1-3-row1025-col1580.fits",
+    "sha256": "54d8428878cb88ab453967503228c9b2426d2cdf63690bc25de7fd7374ac66f8"
+  },
+  {
+    "name": "tess2019107181901-prf-1-3-row1025-col2092.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd3/tess2019107181901-prf-1-3-row1025-col2092.fits",
+    "sha256": "b5b225f053a4885d0877516c885fe540bfae867c3234a4b9d41256627fbd72f7"
+  },
+  {
+    "name": "tess2019107181901-prf-1-3-row1536-col1580.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd3/tess2019107181901-prf-1-3-row1536-col1580.fits",
+    "sha256": "dd6543b55f36bd0168f932d9f60f9af8611c3b28a6f17a54bdf94e89b95a27f9"
+  },
+  {
+    "name": "tess2019107181901-prf-1-3-row1536-col2092.fits",
+    "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd3/tess2019107181901-prf-1-3-row1536-col2092.fits",
+    "sha256": "6fbe7ec330a64756c02a994868fde5b22bebc9cd50f6e6a0e3968176de24ee09"
+  }
+]
